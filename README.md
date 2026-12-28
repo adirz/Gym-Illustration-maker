@@ -89,6 +89,8 @@ const { illustration, problems } = await illustrate(
 
 A request can also hold `details`, a `photo` of the machine, or a `previous` illustration with a `note` on what to change. In Node, `render` can use `toPng` from `gym-illustration-maker/png`.
 
+When a server holds the AI account, send it the second argument of `ask` (`{ request, last }`). There, `readTurn` checks it and `buildQuestion(turn.request, turn.last)` writes the same question.
+
 The checks find impossible positions, not every wrong one, so look at the result before relying on it.
 
 ### For AI agents

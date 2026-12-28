@@ -4,7 +4,7 @@ export { paintSketch } from './canvas.js';
 export { check } from './check.js';
 export { closest, type Match } from './closest.js';
 export { guide } from './guide.js';
-export { ANSWER, buildQuestion, illustrate, type Attempt, type Options, type Picture, type Question, type Request } from './illustrate.js';
+export { ANSWER, buildQuestion, illustrate, readTurn, type Attempt, type Options, type Picture, type Question, type Request, type Review, type Turn } from './illustrate.js';
 export { measure } from './measure.js';
 export { LIBRARY } from './library/index.js';
 export { Sketcher, positionAt, repLength, type Frame, type Move } from './sketcher.js';
